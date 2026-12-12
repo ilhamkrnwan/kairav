@@ -695,6 +695,10 @@
   translate: 14% 0;
 }
 
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .statement-title span { opacity: 0; }
+}
+
 .split-line-mask { padding-block-end: 0.12em; margin-block-end: -0.12em; }
 
 .home-page :is(#selected-work, #features, #skills)::before {

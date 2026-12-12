@@ -70,7 +70,12 @@ export function useHomeSectionMotion(home: Readonly<Ref<HTMLElement | null>>) {
           invalidateOnRefresh: true,
         },
       })
-        .from(statementWords, { yPercent: 40, opacity: 0, stagger: 0.1, duration: 0.2 }, 0)
+        .fromTo(statementWords, { yPercent: 40, opacity: 0 }, {
+          yPercent: 0,
+          opacity: 1,
+          stagger: 0.1,
+          duration: 0.2,
+        }, 0)
         .to(field, { opacity: 0.6, duration: 0.2 }, 0.05)
         .to(field, { rotationX: 50, rotationZ: -12, z: 250, yPercent: 10, duration: 1 }, 0)
         .to(statementWords, { opacity: 0, yPercent: -24, stagger: 0.07, duration: 0.22 }, 0.62)

@@ -3,7 +3,14 @@ const { t, locale } = useI18n()
 
 useDynamicSeo({
   titleKey: 'seo.home.title',
-  descriptionKey: 'seo.home.description'
+  descriptionKey: 'seo.home.description',
+  image: '/og/kairav-home.jpg'
+})
+
+useSeoMeta({
+  ogImageType: 'image/jpeg',
+  ogImageWidth: 1200,
+  ogImageHeight: 630,
 })
 
 // JSON-LD Structured Data for homepage
